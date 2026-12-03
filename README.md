@@ -442,4 +442,4 @@ Released under the MIT License. See [LICENSE](LICENSE).
 ## Author
 
 **Pandurang Vishnu Chate**, Java developer(Spring Boot)
-GitHub: [@pvchate](https://github.com/pvchate) · LinkedIn: [pandurang-chate](www.linkedin.com/in/pandurang-chate-155596189)
+GitHub: [@pvchate](https://github.com/pvchate) · LinkedIn: [pandurang-chate](https://linkedin.com/in/pandurang-chate-155596189)
