@@ -436,3 +436,10 @@ This project is intended for learning, demonstration, and portfolio
 purposes. It uses mock data and should not be connected to real payment
 systems or used to make real financial decisions without appropriate
 security, validation, testing, auditability, and operational controls.
+
+Released under the MIT License. See [LICENSE](LICENSE).
+
+## Author
+
+**Pandurang Vishnu Chate**, Java developer (Spring Boot)
+GitHub: [@pvchate](https://github.com/pvchate) · LinkedIn: [pandurang-chate](https://linkedin.com/in/pandurang-chate-15559618
